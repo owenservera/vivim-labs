@@ -42,7 +42,15 @@
     "state": "launch accepted; later receipt reads denied or uncertain",
     "local_log": "%TEMP%/vivim-r004-test-a9cecb26.log",
     "pass_count": null,
-    "fail_count": null
+    "fail_count": null,
+    "recovered_log": {
+      "sha256": "AB6DAD3F27B889413E3CC5D22E1A4E3AC7C615774E7541F1FBACAB67D8B638D4",
+      "readback_session": "ctl-c6f51e5ec7b78a1c",
+      "state": "completed suites observed in log; original session exit unavailable",
+      "passed": 47,
+      "failed": 0,
+      "ignored": 4
+    }
   },
   "lanes": [
     {
@@ -100,5 +108,37 @@
     }
   ],
   "accounting": "No paid model selected; actual costs unknown without settled usage receipts. Direct NVIDIA NIM free entitlement not qualified; OpenRouter NVIDIA models are not direct NIM.",
-  "next": "Reconcile existing sessions and test log before any new run, qualify exact failures, integrate minimal fixes under compare-and-swap, rerun tests."
+  "next": "Reconcile existing sessions and test log before any new run, qualify exact failures, integrate minimal fixes under compare-and-swap, rerun tests.",
+  "continuation": {
+    "next": "Poll exact sessions, review proposals, qualify minimal patches; do not replay uncertain calls.",
+    "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+    "policy": "free-only; proposal-only; no provider fallback",
+    "model_discovery_session": "ctl-c6f51e5ec7b78a1c",
+    "source_revision": "23ba7514b0bfe1b233d0550dd690b7d62bf7646d",
+    "lanes": [
+      {
+        "id": "adapter",
+        "session": "ses_ddc35900dffe2jOXr0257R8fBd",
+        "host": "ctl-0c9f0913c8c458f3"
+      },
+      {
+        "id": "experiments",
+        "session": "ses_ddc3582b2ffe0dEACRiAMR7OzZ",
+        "host": "ctl-bfb498ecdec1689c"
+      },
+      {
+        "id": "qualification",
+        "session": "ses_ddc356f78ffeBS0Ls0WrpXakrH",
+        "host": "ctl-df5955c84cddc35a"
+      },
+      {
+        "id": "genesis",
+        "session": "ses_ddc3564b0ffed8eYTs1nFcegGR",
+        "host": "ctl-da6516247c85ac50"
+      }
+    ],
+    "state": "step_start observed; model output and cost not yet settled",
+    "native_test_session": "ctl-49fdea13e3630578",
+    "native_test_state": "running at observation"
+  }
 }

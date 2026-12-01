@@ -1,0 +1,2 @@
+# R001 — reusable conversation retrieval
+Acceptance: an agent must invoke one deterministic CLI for arbitrary date selections, inclusive ranges, message/thread filters and prompt-only exports; emit separate ZIP evidence for individual cases. Keep account data private, verify each archive and distinguish actual account coverage from partial operational data and synthetic tests. Full historical acquisition and richer filters remain open until verified.
